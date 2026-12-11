@@ -5,9 +5,9 @@
 <p align="center">
   <a href="https://drive.google.com/file/d/1GKuCdJ1lyx-Z-PKlwPXFPha1Jwydqzpb/view?usp=drive_link"><b>🎥 &nbsp;WATCH VIDEO WALKTHROUGH</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="DL_PR2.html"><b>📄 &nbsp;RENDERED NOTEBOOK (HTML)</b></a>
+  <a href="DL_PR1.html"><b>📄 &nbsp;RENDERED NOTEBOOK (HTML)</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="DL_PR2.ipynb"><b>📓 &nbsp;NOTEBOOK</b></a>
+  <a href="DL_PR1.ipynb"><b>📓 &nbsp;NOTEBOOK</b></a>
 </p>
 
 <p align="center">
