@@ -179,7 +179,7 @@ pip install -r requirements.txt
 jupyter notebook DL_PR2.ipynb
 ```
 
-📄 Rendered notebook: [`DL_PR2.html`](DL_PR1.html)
+📄 Rendered notebook: [`DL_PR1.html`](DL_PR1.html)
 
 ---
 
