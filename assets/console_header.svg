@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#1a2140"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="300" rx="16" fill="url(#bg)"/>
+
+  <text x="40" y="52" font-family="Courier New, monospace" font-size="13" fill="#4cc9f0" letter-spacing="5">DEEP LEARNING · MIXING CONSOLE</text>
+  <text x="40" y="104" font-family="Courier New, monospace" font-size="42" font-weight="bold" fill="#ffffff">Adult Income</text>
+  <text x="40" y="140" font-family="Courier New, monospace" font-size="22" fill="#c9d3ff">Classification with ANNs</text>
+  <text x="40" y="170" font-family="Courier New, monospace" font-size="14" fill="#8793c9">Is income &gt; 50K per year?</text>
+  <text x="40" y="262" font-family="Courier New, monospace" font-size="12" fill="#6c7aa8" letter-spacing="2">SIX KNOBS · ONE AT A TIME</text>
+
+  <g>
+    <line x1="335" y1="185" x2="385" y2="175" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="335" y1="185" x2="385" y2="200" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="335" y1="185" x2="385" y2="225" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="335" y1="185" x2="385" y2="250" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="335" y1="215" x2="385" y2="175" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="335" y1="215" x2="385" y2="200" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="335" y1="215" x2="385" y2="225" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="335" y1="215" x2="385" y2="250" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="335" y1="245" x2="385" y2="175" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="335" y1="245" x2="385" y2="200" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="335" y1="245" x2="385" y2="225" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="335" y1="245" x2="385" y2="250" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="385" y1="175" x2="435" y2="200" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="385" y1="175" x2="435" y2="230" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="385" y1="200" x2="435" y2="200" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="385" y1="200" x2="435" y2="230" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="385" y1="225" x2="435" y2="200" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="385" y1="225" x2="435" y2="230" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="385" y1="250" x2="435" y2="200" stroke="#4cc9f0" stroke-opacity="0.25"/>
+<line x1="385" y1="250" x2="435" y2="230" stroke="#4cc9f0" stroke-opacity="0.25"/>
+    <circle cx="335" cy="185" r="5" fill="#4cc9f0"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="335" cy="215" r="5" fill="#4cc9f0"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle cx="335" cy="245" r="5" fill="#4cc9f0"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="385" cy="175" r="5" fill="#4cc9f0"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle cx="385" cy="200" r="5" fill="#4cc9f0"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="385" cy="225" r="5" fill="#4cc9f0"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="385" cy="250" r="5" fill="#4cc9f0"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle cx="435" cy="200" r="5" fill="#4cc9f0"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+<circle cx="435" cy="230" r="5" fill="#4cc9f0"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- console panel -->
+  <rect x="465" y="30" width="400" height="248" rx="12" fill="#10162b" stroke="#2c3560" stroke-width="2"/>
+  <!-- channel 1 -->
+  <circle cx="500" cy="50" r="5" fill="#ff6b6b" opacity="0.15">
+    <animate attributeName="opacity" values="0.15;0.15;1;1;0.15;0.15" keyTimes="0;0.01;0.02;0.11;0.12;1" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="497" y="70" width="6" height="150" rx="3" fill="#0b0f1a"/>
+  <g stroke="#3a4468" stroke-width="1">
+    <line x1="486" y1="70" x2="492" y2="70"/><line x1="486" y1="108" x2="492" y2="108"/>
+    <line x1="486" y1="145" x2="492" y2="145"/><line x1="486" y1="183" x2="492" y2="183"/>
+    <line x1="486" y1="220" x2="492" y2="220"/>
+  </g>
+  <rect x="486" y="130" width="28" height="18" rx="4" fill="#ff6b6b" stroke="#ffffff" stroke-opacity="0.6">
+    <animate attributeName="y" values="130;130;90;130;130" keyTimes="0;0.01;0.06;0.12;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <text x="500" y="244" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#ff6b6b">ACT</text>
+  <text x="500" y="262" text-anchor="middle" font-family="Courier New, monospace" font-size="10" fill="#6c7aa8">CH1</text>
+  <!-- channel 2 -->
+  <circle cx="565" cy="50" r="5" fill="#ffd60a" opacity="0.15">
+    <animate attributeName="opacity" values="0.15;0.15;1;1;0.15;0.15" keyTimes="0;0.17;0.18;0.27;0.28;1" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="562" y="70" width="6" height="150" rx="3" fill="#0b0f1a"/>
+  <g stroke="#3a4468" stroke-width="1">
+    <line x1="551" y1="70" x2="557" y2="70"/><line x1="551" y1="108" x2="557" y2="108"/>
+    <line x1="551" y1="145" x2="557" y2="145"/><line x1="551" y1="183" x2="557" y2="183"/>
+    <line x1="551" y1="220" x2="557" y2="220"/>
+  </g>
+  <rect x="551" y="130" width="28" height="18" rx="4" fill="#ffd60a" stroke="#ffffff" stroke-opacity="0.6">
+    <animate attributeName="y" values="130;130;185;130;130" keyTimes="0;0.17;0.22;0.28;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <text x="565" y="244" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#ffd60a">INIT</text>
+  <text x="565" y="262" text-anchor="middle" font-family="Courier New, monospace" font-size="10" fill="#6c7aa8">CH2</text>
+  <!-- channel 3 -->
+  <circle cx="630" cy="50" r="5" fill="#80ed99" opacity="0.15">
+    <animate attributeName="opacity" values="0.15;0.15;1;1;0.15;0.15" keyTimes="0;0.33;0.34;0.43;0.44;1" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="627" y="70" width="6" height="150" rx="3" fill="#0b0f1a"/>
+  <g stroke="#3a4468" stroke-width="1">
+    <line x1="616" y1="70" x2="622" y2="70"/><line x1="616" y1="108" x2="622" y2="108"/>
+    <line x1="616" y1="145" x2="622" y2="145"/><line x1="616" y1="183" x2="622" y2="183"/>
+    <line x1="616" y1="220" x2="622" y2="220"/>
+  </g>
+  <rect x="616" y="130" width="28" height="18" rx="4" fill="#80ed99" stroke="#ffffff" stroke-opacity="0.6">
+    <animate attributeName="y" values="130;130;110;130;130" keyTimes="0;0.33;0.38;0.44;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <text x="630" y="244" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#80ed99">LOSS</text>
+  <text x="630" y="262" text-anchor="middle" font-family="Courier New, monospace" font-size="10" fill="#6c7aa8">CH3</text>
+  <!-- channel 4 -->
+  <circle cx="695" cy="50" r="5" fill="#4cc9f0" opacity="0.15">
+    <animate attributeName="opacity" values="0.15;0.15;1;1;0.15;0.15" keyTimes="0;0.49;0.50;0.59;0.60;1" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="692" y="70" width="6" height="150" rx="3" fill="#0b0f1a"/>
+  <g stroke="#3a4468" stroke-width="1">
+    <line x1="681" y1="70" x2="687" y2="70"/><line x1="681" y1="108" x2="687" y2="108"/>
+    <line x1="681" y1="145" x2="687" y2="145"/><line x1="681" y1="183" x2="687" y2="183"/>
+    <line x1="681" y1="220" x2="687" y2="220"/>
+  </g>
+  <rect x="681" y="130" width="28" height="18" rx="4" fill="#4cc9f0" stroke="#ffffff" stroke-opacity="0.6">
+    <animate attributeName="y" values="130;130;170;130;130" keyTimes="0;0.49;0.54;0.60;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <text x="695" y="244" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#4cc9f0">BN</text>
+  <text x="695" y="262" text-anchor="middle" font-family="Courier New, monospace" font-size="10" fill="#6c7aa8">CH4</text>
+  <!-- channel 5 -->
+  <circle cx="760" cy="50" r="5" fill="#c77dff" opacity="0.15">
+    <animate attributeName="opacity" values="0.15;0.15;1;1;0.15;0.15" keyTimes="0;0.65;0.66;0.75;0.76;1" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="757" y="70" width="6" height="150" rx="3" fill="#0b0f1a"/>
+  <g stroke="#3a4468" stroke-width="1">
+    <line x1="746" y1="70" x2="752" y2="70"/><line x1="746" y1="108" x2="752" y2="108"/>
+    <line x1="746" y1="145" x2="752" y2="145"/><line x1="746" y1="183" x2="752" y2="183"/>
+    <line x1="746" y1="220" x2="752" y2="220"/>
+  </g>
+  <rect x="746" y="130" width="28" height="18" rx="4" fill="#c77dff" stroke="#ffffff" stroke-opacity="0.6">
+    <animate attributeName="y" values="130;130;95;130;130" keyTimes="0;0.65;0.70;0.76;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <text x="760" y="244" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#c77dff">OPT</text>
+  <text x="760" y="262" text-anchor="middle" font-family="Courier New, monospace" font-size="10" fill="#6c7aa8">CH5</text>
+  <!-- channel 6 -->
+  <circle cx="825" cy="50" r="5" fill="#ff9e00" opacity="0.15">
+    <animate attributeName="opacity" values="0.15;0.15;1;1;0.15;0.15" keyTimes="0;0.81;0.82;0.91;0.92;1" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="822" y="70" width="6" height="150" rx="3" fill="#0b0f1a"/>
+  <g stroke="#3a4468" stroke-width="1">
+    <line x1="811" y1="70" x2="817" y2="70"/><line x1="811" y1="108" x2="817" y2="108"/>
+    <line x1="811" y1="145" x2="817" y2="145"/><line x1="811" y1="183" x2="817" y2="183"/>
+    <line x1="811" y1="220" x2="817" y2="220"/>
+  </g>
+  <rect x="811" y="130" width="28" height="18" rx="4" fill="#ff9e00" stroke="#ffffff" stroke-opacity="0.6">
+    <animate attributeName="y" values="130;130;150;130;130" keyTimes="0;0.81;0.86;0.92;1" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <text x="825" y="244" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#ff9e00">METR</text>
+  <text x="825" y="262" text-anchor="middle" font-family="Courier New, monospace" font-size="10" fill="#6c7aa8">CH6</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozOWY5MDE4NC0yOGI4LTRiY2UtYjllMC1jZTdkYjkzMGYwMTAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAFkPtk4zYFruWtba0CFzvMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkY2ZjNjNiYy0yN2NkLTQ3MmQtOTMyZC1jMzJjMmZmNTYxMDZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo+sXsvGONgBPPQ+QHkSK2rwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggZUNzP1/IR0GdUDtzJ8EHfBwgPQrb8i13a5u2bO5r/BykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOXh2azZrd1kJzY9rovVeW0AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIK7Y7Bd3uUidl/fGbNF3P2+uUFP9x+rfE/qDZQgUDsYjZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSoeZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjM5ZjkwMTg0LTI4YjgtNGJjZS1iOWUwLWNlN2RiOTMwZjAxMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQ0NjA4NGM1LTg4M2QtNDdjNi05MmNlLWUxY2Y5MzIxOGNiYXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBlQ3M/X8hHQZ1QO3MnwQd8HCA9CtvyLXdrm7Zs7mv8HKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg9CfsnAcm6SbIXXcZv4/7bouGvd+bF+PXK51YKAN94zmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggnP8kOnlyfHMXibg1QifORGHTFQInntYnnaq/gZQjyxB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEw923gwS4cxUOmBsnb4U2YgxxtHs2pLDGHG0LCiaXYefvkhPjvNBErUefFshusPy/yJ5uW8hIT0Z/d8Tchfk/M=</c2pa:manifest></metadata></svg>
