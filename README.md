@@ -110,41 +110,41 @@ A controlled study of how **six design choices** affect an Artificial Neural Net
 <table>
 <tr>
 <td width="50%" align="center">
-  <img src="plots/eda_class_balance.png" alt="class balance" /><br>
+  <img src="assets/plots/eda_class_balance.png" alt="class balance" /><br>
   <sub><b>Class balance</b> · about 75% ≤50K vs 25% >50K</sub>
 </td>
 <td width="50%" align="center">
-  <img src="plots/activation_comparison.png" alt="activations" /><br>
+  <img src="assets/plots/activation_comparison.png" alt="activations" /><br>
   <sub><b>Activation comparison</b> · training vs validation accuracy for ReLU, tanh, sigmoid, ELU</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-  <img src="plots/initialiser_convergence.png" alt="initialisers" /><br>
+  <img src="assets/plots/initialiser_convergence.png" alt="initialisers" /><br>
   <sub><b>Initialiser convergence</b> · zeros stays at the majority-class rate</sub>
 </td>
 <td width="50%" align="center">
-  <img src="plots/weight_distributions.png" alt="weights" /><br>
+  <img src="assets/plots/weight_distributions.png" alt="weights" /><br>
   <sub><b>Weight distributions</b> · He normal and Glorot uniform, before vs after training</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-  <img src="plots/loss_f1_comparison.png" alt="loss" /><br>
+  <img src="assets/plots/loss_f1_comparison.png" alt="loss" /><br>
   <sub><b>Loss comparison</b> · validation F1 for BCE vs MSE (class 1)</sub>
 </td>
 <td width="50%" align="center">
-  <img src="plots/batchnorm_dynamics.png" alt="batchnorm" /><br>
+  <img src="assets/plots/batchnorm_dynamics.png" alt="batchnorm" /><br>
   <sub><b>BatchNorm dynamics</b> · loss and accuracy with and without BatchNorm</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
-  <img src="plots/optimiser_convergence.png" alt="optimisers" /><br>
+  <img src="assets/plots/optimiser_convergence.png" alt="optimisers" /><br>
   <sub><b>Optimiser convergence</b> · validation accuracy for 5 optimisers</sub>
 </td>
 <td width="50%" align="center">
-  <img src="plots/roc_curves.png" alt="roc" /><br>
+  <img src="assets/plots/roc_curves.png" alt="roc" /><br>
   <sub><b>ROC curves</b> · baseline vs weighted BCE vs final model</sub>
 </td>
 </tr>
@@ -157,7 +157,7 @@ A controlled study of how **six design choices** affect an Artificial Neural Net
 <!-- Paste the output of df_results.round(4).to_markdown(index=False) here -->
 
 <p align="center">
-  <img src="plots/results_table.png" alt="results table" width="100%" />
+  <img src="assets/plots/results_table.png" alt="results table" width="100%" />
 </p>
 
 > [!NOTE]
