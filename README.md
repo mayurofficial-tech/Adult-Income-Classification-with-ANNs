@@ -161,7 +161,11 @@ A controlled study of how **six design choices** affect an Artificial Neural Net
 </p>
 
 > [!NOTE]
-> **Key findings:** *add 2–3 lines here, e.g. which technique raised minority-class F1 most, and which settings made little difference.*
+> **Key findings**
+>
+> - **Class weighting had the biggest effect on minority-class performance.** Weighted BCE raised Recall for the >50K class from [0.__] to [0.__] (F1: [0.__] → [0.__]), at the cost of some Precision, because it makes the model pay more for missing high earners.
+> - **Activation, initialiser, BatchNorm and optimiser made little difference to final F1** (all within about [0.0_] of each other). On this small network with standardised inputs they mainly changed convergence speed and stability, not the final result. The one clear failure was **zeros initialisation**, which stayed at the ~75% majority-class rate.
+> - **MSE** performed [slightly worse / similar] to BCE, and **Focal Loss** [did / did not] beat weighted BCE here, since the imbalance is only about 3:1. The final combined model reached **F1 = [0.__] and ROC-AUC = [0.__]**.Key findings:** *add 2–3 lines here, e.g. which technique raised minority-class F1 most, and which settings made little difference.*
 
 ---
 
